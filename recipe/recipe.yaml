@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.21.1"
+  version: "1.21.2"
 
 package:
   name: gopherjs
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/gopherjs/gopherjs/archive/v${{ version }}.tar.gz
-  sha256: 5198d32b8cf78c4c7cd6f2286c7596d19cd7387d1ccdba60d2f8d8ea7f93eee2
+  sha256: 1be47452b5f64afb81b988aa9c929f2b63c40693828483ab94f5e090dc160296
 
 build:
   number: 0
